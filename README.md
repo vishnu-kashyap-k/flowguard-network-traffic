@@ -16,7 +16,7 @@ flowguard-network-traffic/
 ├── data/                  # not on GitHub (created by the notebooks)
 │   ├── raw/               # downloaded CSV files
 │   └── cleaned/           # cleaned data, sample, features, results (parquet)
-├── docs/                  # # column groups, column profile, final presentation
+├── docs/                  # column groups, column profile, final presentation
 ├── models/                # saved preprocessor, models and pipelines (.pkl)
 ├── notebooks/             # 01 to 10
 ├── streamlit/app.py       # dashboard
